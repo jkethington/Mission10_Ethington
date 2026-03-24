@@ -1,0 +1,18 @@
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773693510315}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773693510324}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773693510398}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773693510402}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773693512751}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773693513033}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773694569317}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773694569319}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773694569328}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773694569329}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773694571756}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773694575137}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773696431126}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773696431128}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H1","location":"Bowlerlist.tsx:fetchBowlers:start","message":"Starting fetchBowlers","data":{},"timestamp":1773696431129}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H5","location":"Bowlerlist.tsx:render","message":"Rendering BowlerList","data":{"count":0},"timestamp":1773696431126}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773696431403}
+{"sessionId":"edc5a9","runId":"initial","hypothesisId":"H4","location":"Bowlerlist.tsx:fetchBowlers:error","message":"Error during fetchBowlers","data":{"error":"TypeError: Failed to fetch"},"timestamp":1773696435765}
