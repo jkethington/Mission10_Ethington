@@ -1,0 +1,6 @@
+@Mission10_Ethington_HostAddress = http://localhost:5209
+
+GET {{Mission10_Ethington_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
